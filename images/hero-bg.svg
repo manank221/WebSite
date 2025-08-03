@@ -3,10 +3,10 @@
   <defs>
     <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#4a6baf;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#6c63ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8a978;stop-opacity:0.8" />
     </linearGradient>
-    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
-      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
     </pattern>
   </defs>
   
@@ -21,26 +21,41 @@
   <circle cx="1000" cy="650" r="150" fill="rgba(255,255,255,0.1)"/>
   <circle cx="600" cy="400" r="200" fill="rgba(255,255,255,0.05)"/>
   
+  <!-- Male Silhouette (Simplified) -->
+  <g opacity="0.2">
+    <circle cx="300" cy="300" r="40" fill="#ffffff" />
+    <path d="M250 350 L350 350 L350 450 L320 450 L320 500 L280 500 L280 450 L250 450 Z" fill="#ffffff" />
+  </g>
+  
+  <!-- Female Silhouette (Simplified) -->
+  <g opacity="0.2">
+    <circle cx="900" cy="300" r="40" fill="#ffffff" />
+    <path d="M850 350 L950 350 L930 500 L870 500 Z" fill="#ffffff" />
+  </g>
+  
   <!-- Service Icons (Simplified) -->
   <g fill="rgba(255,255,255,0.2)">
     <!-- Content Writing -->
-    <path d="M100,300 h50 v10 h-50 z M100,320 h40 v10 h-40 z M100,340 h45 v10 h-45 z" />
+    <path d="M100,600 h50 v10 h-50 z M100,620 h40 v10 h-40 z M100,640 h45 v10 h-45 z" />
     
     <!-- Design -->
-    <path d="M300,500 l25,-40 l25,40 z" />
+    <path d="M300,700 l25,-40 l25,40 z" />
     
     <!-- Counselling -->
-    <circle cx="500" cy="200" r="25" />
-    <path d="M475,240 v30 h50 v-30 z" />
+    <circle cx="500" cy="600" r="25" />
+    <path d="M475,640 v30 h50 v-30 z" />
     
     <!-- Web Design -->
-    <rect x="700" y="300" width="50" height="40" rx="5" />
-    <path d="M710,310 h30 M710,320 h20 M710,330 h25" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none" />
+    <rect x="700" y="600" width="50" height="40" rx="5" />
+    <path d="M710,610 h30 M710,620 h20 M710,630 h25" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none" />
     
     <!-- Notes -->
-    <path d="M900,500 h40 v50 h-40 z M910,510 h20 v5 h-20 z M910,520 h20 v5 h-20 z M910,530 h20 v5 h-20 z" />
+    <path d="M900,700 h40 v50 h-40 z M910,710 h20 v5 h-20 z M910,720 h20 v5 h-20 z M910,730 h20 v5 h-20 z" />
     
     <!-- Translation -->
-    <path d="M1100,200 h-20 l10,20 z M1120,200 h20 l-10,20 z" />
+    <path d="M1100,600 h-20 l10,20 z M1120,600 h20 l-10,20 z" />
   </g>
+  
+  <!-- SkillGrid Text -->
+  <text x="600" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="rgba(255,255,255,0.3)">SkillGrid</text>
 </svg>

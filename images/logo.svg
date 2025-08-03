@@ -4,33 +4,39 @@
     .logo-text { font-family: Arial, sans-serif; font-weight: bold; }
     .male { fill: #4a6baf; }
     .female { fill: #f8a978; }
-    .grid { stroke: #333; stroke-width: 2; }
+    .grid { stroke: #333; stroke-width: 1.5; }
+    .grid-bg { fill: rgba(240, 240, 240, 0.5); }
   </style>
   
   <!-- Background Circle -->
   <circle cx="100" cy="100" r="95" fill="white" stroke="#4a6baf" stroke-width="5"/>
   
+  <!-- Grid Background -->
+  <rect x="40" y="40" width="120" height="120" class="grid-bg" rx="5" ry="5"/>
+  
   <!-- Grid Lines -->
   <g class="grid">
-    <line x1="40" y1="40" x2="160" y2="40" />
+    <line x1="40" y1="60" x2="160" y2="60" />
     <line x1="40" y1="80" x2="160" y2="80" />
+    <line x1="40" y1="100" x2="160" y2="100" />
     <line x1="40" y1="120" x2="160" y2="120" />
-    <line x1="40" y1="160" x2="160" y2="160" />
+    <line x1="40" y1="140" x2="160" y2="140" />
     
-    <line x1="40" y1="40" x2="40" y2="160" />
+    <line x1="60" y1="40" x2="60" y2="160" />
     <line x1="80" y1="40" x2="80" y2="160" />
+    <line x1="100" y1="40" x2="100" y2="160" />
     <line x1="120" y1="40" x2="120" y2="160" />
-    <line x1="160" y1="40" x2="160" y2="160" />
+    <line x1="140" y1="40" x2="140" y2="160" />
   </g>
   
   <!-- Male Silhouette -->
-  <circle cx="70" cy="70" r="20" class="male" />
-  <path d="M50 100 L90 100 L90 130 L80 130 L80 150 L60 150 L60 130 L50 130 Z" class="male" />
+  <circle cx="70" cy="70" r="15" class="male" />
+  <path d="M55 90 L85 90 L85 120 L75 120 L75 135 L65 135 L65 120 L55 120 Z" class="male" />
   
   <!-- Female Silhouette -->
-  <circle cx="130" cy="70" r="20" class="female" />
-  <path d="M110 100 L150 100 L140 150 L120 150 Z" class="female" />
+  <circle cx="130" cy="70" r="15" class="female" />
+  <path d="M115 90 L145 90 L140 135 L120 135 Z" class="female" />
   
   <!-- Text -->
-  <text x="100" y="180" text-anchor="middle" class="logo-text" font-size="18" fill="#333">SkillGrid</text>
+  <text x="100" y="180" text-anchor="middle" class="logo-text" font-size="20" fill="#333">SkillGrid</text>
 </svg>
